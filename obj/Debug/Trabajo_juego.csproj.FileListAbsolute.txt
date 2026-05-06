@@ -1,0 +1,10 @@
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\bin\Debug\Trabajo_juego.exe.config
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\bin\Debug\Trabajo_juego.exe
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\bin\Debug\Trabajo_juego.pdb
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\Trabajo_juego.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\TareaAcademica5.Form1.resources
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\Trabajo_juego.Properties.Resources.resources
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\Trabajo_juego.csproj.GenerateResource.cache
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\Trabajo_juego.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\Trabajo_juego.exe
+C:\Users\USER\Desktop\lunes\Videojuego\Trabajo_juego\obj\Debug\Trabajo_juego.pdb
